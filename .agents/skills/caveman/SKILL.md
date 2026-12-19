@@ -9,3 +9,4 @@ Identify the actual question and required deliverable. Remove filler, redundant 
 
 ## Completion
 Deliver the requested result, verify material claims or actions, and state unresolved blockers. Respect user instructions and available permissions.
+
