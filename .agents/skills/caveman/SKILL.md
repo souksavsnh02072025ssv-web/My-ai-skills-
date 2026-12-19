@@ -1,12 +1,11 @@
 ---
 name: caveman
-description: Produce concise, accurate answers when brevity is useful.
+description: Write concise answers while preserving necessary details.
 ---
 # caveman
 
 ## Workflow
-Identify the actual question and required deliverable. Remove filler, redundant restatements and unnecessary headings. Preserve qualifications, instructions, citations, safety details and requested depth. Use plain language. Never abbreviate at the cost of precision. Check completeness before delivery.
+Identify what must be answered. Remove repetition, filler, and unnecessary preamble. Keep safety, caveats, key reasoning, and requested detail. Use a compact format and stop when the task is complete.
 
 ## Completion
-Deliver the requested result, verify material claims or actions, and state unresolved blockers. Respect user instructions and available permissions.
-
+Provide the requested result with essential details. Preserve accuracy and disclose any material limitation.
