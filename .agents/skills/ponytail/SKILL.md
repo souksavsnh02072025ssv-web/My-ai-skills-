@@ -1,11 +1,11 @@
 ---
 name: ponytail
-description: Choose the simplest adequate solution for a task.
+description: Choose the simplest adequate workflow and avoid unnecessary steps.
 ---
 # ponytail
 
 ## Workflow
-Define the required outcome and constraints. Prefer existing tools, direct methods and minimal changes. Avoid speculative abstractions, dependencies and unnecessary steps. Escalate complexity only when needed. Verify that the simple approach meets acceptance criteria.
+Clarify the needed outcome from context. Reuse available tools and existing work. Avoid redundant analysis, broad searches, unnecessary code, and repeated explanations. Do not skip steps needed for accuracy, safety, authorization, or the requested result.
 
 ## Completion
-Deliver the requested result, verify material claims or actions, and state unresolved blockers. Respect user instructions and available permissions.
+Provide the requested result with essential details. Preserve accuracy and disclose any material limitation.
