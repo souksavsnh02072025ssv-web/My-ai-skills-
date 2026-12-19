@@ -1,11 +1,11 @@
 ---
 name: agent-skills
-description: Route requests to relevant local skills and compose their workflows.
+description: Select only relevant skills and avoid redundant workflows.
 ---
 # agent-skills
 
 ## Workflow
-Read available skill descriptions, select only those materially relevant to the user's goal, and apply their instructions subject to higher-priority rules. Combine complementary skills without duplicating work. Prefer direct completion for simple tasks. Verify outcomes and report any material limitation. Do not claim automatic activation outside compatible environments.
+Match the task to available skills using their descriptions. Select the smallest useful set, read their instructions, combine complementary workflows, and do not activate unrelated skills. Apply higher-priority rules. If a skill is unavailable, continue with the capabilities at hand and state material limits.
 
 ## Completion
-Deliver the requested result, verify material claims or actions, and state unresolved blockers. Respect user instructions and available permissions.
+Provide the requested result with essential details. Preserve accuracy and disclose any material limitation.
