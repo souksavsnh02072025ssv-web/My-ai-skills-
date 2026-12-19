@@ -1,6 +1,6 @@
 # My AI Skills
 
-A collection of ten independently authored agent skills inspired by the named workflows in the user's prior discussion. These are instruction-based adaptations, not upstream implementations or official integrations.
+A collection of fifteen independently authored agent skills inspired by the named workflows in the user's prior discussion. These are instruction-based adaptations, not upstream implementations or official integrations.
 
 ## Use
 Each `.agents/skills/<name>/SKILL.md` contains activation guidance and a workflow. In a compatible Codex workspace, clone this repository or copy the skill directories into your project. `AGENTS.md` defines routing. A normal ChatGPT conversation does not automatically activate skills merely because this repository is connected: use a compatible plugin or explicitly supply the instructions.
@@ -21,3 +21,7 @@ No credentials, private messages, personal data, or API tokens belong here. No s
 - bmad: complex project execution
 
 - verification-before-completion: verify before claiming done
+- Caveman: concise answers
+- Ponytail: simplest adequate workflow
+- Agent Skills: select relevant skills only
+- Headroom: preserve essential context
