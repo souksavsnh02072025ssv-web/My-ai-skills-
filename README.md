@@ -19,3 +19,5 @@ No credentials, private messages, personal data, or API tokens belong here. No s
 - agent-reach: tool selection
 - agent-skills: skill routing
 - bmad: complex project execution
+
+- verification-before-completion: verify before claiming done
